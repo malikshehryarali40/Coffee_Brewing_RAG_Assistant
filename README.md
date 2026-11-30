@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation (RAG) assistant that answers questions about ho
 
 - **Notebook (main submission):** `Coffee_Brewing_RAG_Assistant.ipynb`. Open it in Google Colab and click *Runtime → Run all*.
 - **Web Interface:** Built using **Streamlit** (`app.py`).
-- **Live App URL:** [https://coffee-brewing-rag-assistant.streamlit.app](https://coffee-brewing-rag-assistant.streamlit.app)
+- **Live App URL:** ([https://coffee-brewing-rag-assistant.streamlit.app](https://coffeebrewingragassistantgit-htf43cunohsnodfyewaqwf.streamlit.app/))
 
 ## Pipeline
 
