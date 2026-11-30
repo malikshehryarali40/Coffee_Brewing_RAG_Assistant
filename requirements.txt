@@ -1,0 +1,7 @@
+streamlit
+chromadb>=1.0
+sentence-transformers
+google-genai
+pypdf
+python-docx
+pandas

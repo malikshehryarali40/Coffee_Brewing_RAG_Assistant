@@ -1,0 +1,8 @@
+# One word or phrase per line. Lines starting with # are ignored.
+# Both the user's question and the model's answer are checked.
+stupid
+idiot
+hack
+password
+kill
+hate
